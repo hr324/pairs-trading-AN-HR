@@ -1,0 +1,24 @@
+data:
+  start: "2015-01-01"
+  end: "2023-12-31"
+  tickers: ["KO","PEP","XOM","CVX","MSFT","AAPL"]
+screen:
+  corr_threshold: 0.8
+  coint_pvalue_threshold: 0.05
+features:
+  zscore_window: 60
+trade:
+  theta_in: 2.0
+  theta_out: 1.0
+  max_gross_exposure: 1.0
+  position_size: 1.0
+  slippage_bps: 1.0
+  borrow_bps_daily: 0.0
+optimize:
+  theta_in_grid: [1.0,1.25,1.5,1.75,2.0,2.25]
+  theta_out_grid: [0.25,0.5,0.75,1.0]
+  metric: "sharpe"
+  train_years: 2
+  test_months: 6
+plot:
+  show: true
