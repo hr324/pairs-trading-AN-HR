@@ -22,3 +22,20 @@ optimize:
   test_months: 6
 plot:
   show: true
+ml:
+  max_pairs: 10
+  train_fraction: 0.7
+  feature_window: 20
+  horizon_days: 5
+  entry_threshold: 1.5
+  exit_band: 1.0
+  probability_threshold: 0.6
+  hidden_layers: [64, 32]
+  max_iter: 400
+  random_state: 42
+  min_train_samples: 40
+news:
+  headless: true
+  timeout_seconds: 10
+  headlines_per_ticker: 20
+  model_name: "ProsusAI/finbert"
